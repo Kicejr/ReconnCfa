@@ -1,0 +1,8 @@
+torch>=2.15.0
+torchvision>=0.29.2
+opencv-python>=5.1.0.95
+scikit-learn>=1.9.1
+matplotlib>=3.11.2
+pillow>=13.0.0
+numpy>=2.4.6
+gradio>=6.33.0

@@ -1,0 +1,307 @@
+{
+  "seuil_choisi": 0.45,
+  "justification_seuil": "Seuil 0.45 choisi sur data/valid : meilleur taux de bonnes réponses (84.4 %) avec un taux de rejet des vrais billets de 4.7 %.",
+  "validation": {
+    "nb_images": 64,
+    "courbe_seuils": [
+      {
+        "seuil": 0.3,
+        "taux_bonnes_reponses": 0.84375,
+        "taux_rejet_billets": 0.0,
+        "taux_rejet_sans_billet": null,
+        "nb_billets": 64,
+        "nb_sans_billet": 0
+      },
+      {
+        "seuil": 0.35,
+        "taux_bonnes_reponses": 0.84375,
+        "taux_rejet_billets": 0.0,
+        "taux_rejet_sans_billet": null,
+        "nb_billets": 64,
+        "nb_sans_billet": 0
+      },
+      {
+        "seuil": 0.4,
+        "taux_bonnes_reponses": 0.84375,
+        "taux_rejet_billets": 0.015625,
+        "taux_rejet_sans_billet": null,
+        "nb_billets": 64,
+        "nb_sans_billet": 0
+      },
+      {
+        "seuil": 0.45,
+        "taux_bonnes_reponses": 0.84375,
+        "taux_rejet_billets": 0.046875,
+        "taux_rejet_sans_billet": null,
+        "nb_billets": 64,
+        "nb_sans_billet": 0
+      },
+      {
+        "seuil": 0.5,
+        "taux_bonnes_reponses": 0.828125,
+        "taux_rejet_billets": 0.09375,
+        "taux_rejet_sans_billet": null,
+        "nb_billets": 64,
+        "nb_sans_billet": 0
+      },
+      {
+        "seuil": 0.55,
+        "taux_bonnes_reponses": 0.828125,
+        "taux_rejet_billets": 0.125,
+        "taux_rejet_sans_billet": null,
+        "nb_billets": 64,
+        "nb_sans_billet": 0
+      },
+      {
+        "seuil": 0.6,
+        "taux_bonnes_reponses": 0.796875,
+        "taux_rejet_billets": 0.171875,
+        "taux_rejet_sans_billet": null,
+        "nb_billets": 64,
+        "nb_sans_billet": 0
+      },
+      {
+        "seuil": 0.65,
+        "taux_bonnes_reponses": 0.78125,
+        "taux_rejet_billets": 0.203125,
+        "taux_rejet_sans_billet": null,
+        "nb_billets": 64,
+        "nb_sans_billet": 0
+      },
+      {
+        "seuil": 0.7,
+        "taux_bonnes_reponses": 0.734375,
+        "taux_rejet_billets": 0.25,
+        "taux_rejet_sans_billet": null,
+        "nb_billets": 64,
+        "nb_sans_billet": 0
+      },
+      {
+        "seuil": 0.75,
+        "taux_bonnes_reponses": 0.6875,
+        "taux_rejet_billets": 0.296875,
+        "taux_rejet_sans_billet": null,
+        "nb_billets": 64,
+        "nb_sans_billet": 0
+      },
+      {
+        "seuil": 0.8,
+        "taux_bonnes_reponses": 0.640625,
+        "taux_rejet_billets": 0.359375,
+        "taux_rejet_sans_billet": null,
+        "nb_billets": 64,
+        "nb_sans_billet": 0
+      },
+      {
+        "seuil": 0.85,
+        "taux_bonnes_reponses": 0.59375,
+        "taux_rejet_billets": 0.40625,
+        "taux_rejet_sans_billet": null,
+        "nb_billets": 64,
+        "nb_sans_billet": 0
+      },
+      {
+        "seuil": 0.9,
+        "taux_bonnes_reponses": 0.515625,
+        "taux_rejet_billets": 0.484375,
+        "taux_rejet_sans_billet": null,
+        "nb_billets": 64,
+        "nb_sans_billet": 0
+      },
+      {
+        "seuil": 0.95,
+        "taux_bonnes_reponses": 0.328125,
+        "taux_rejet_billets": 0.671875,
+        "taux_rejet_sans_billet": null,
+        "nb_billets": 64,
+        "nb_sans_billet": 0
+      }
+    ]
+  },
+  "test": {
+    "nb_images": 64,
+    "taux_bonnes_reponses": 0.8281,
+    "taux_rejet_billets": 0.0625,
+    "taux_rejet_sans_billet": null,
+    "etiquettes_matrice": [
+      "500",
+      "1000",
+      "2000",
+      "5000",
+      "10000",
+      "rejet"
+    ],
+    "matrice_confusion": [
+      [
+        16,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        9,
+        0,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        14,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "par_classe": {
+      "500": {
+        "precision": 0.9412,
+        "rappel": 0.8889,
+        "f1": 0.9143,
+        "support": 18
+      },
+      "1000": {
+        "precision": 0.8182,
+        "rappel": 0.6923,
+        "f1": 0.75,
+        "support": 13
+      },
+      "2000": {
+        "precision": 0.9333,
+        "rappel": 0.8235,
+        "f1": 0.875,
+        "support": 17
+      },
+      "5000": {
+        "precision": 1.0,
+        "rappel": 0.8889,
+        "f1": 0.9412,
+        "support": 9
+      },
+      "10000": {
+        "precision": 0.6667,
+        "rappel": 0.8571,
+        "f1": 0.75,
+        "support": 7
+      }
+    },
+    "erreurs": [
+      {
+        "image": "billet_10000_0065_jpg.rf.4f4249cb95b673e32facc603b4a9ecb0.jpg",
+        "fichier_annote": "resultats/erreurs/err_billet_10000_0065_jpg.rf.4f4249cb95b673e32facc603b4a9ecb0.jpg",
+        "verite": "10000",
+        "prediction": "2000",
+        "score": 0.8469,
+        "classe_brute": "2000"
+      },
+      {
+        "image": "billet_2000_0091_jpg.rf.13a203d4dd626d61eb70951f7f1b87aa.jpg",
+        "fichier_annote": "resultats/erreurs/err_billet_2000_0091_jpg.rf.13a203d4dd626d61eb70951f7f1b87aa.jpg",
+        "verite": "2000",
+        "prediction": "10000",
+        "score": 0.5668,
+        "classe_brute": "10000"
+      },
+      {
+        "image": "billet_500_1000_5000_0026_jpg.rf.de60a2efe2e1977aadac9a3682b777ff.jpg",
+        "fichier_annote": "resultats/erreurs/err_billet_500_1000_5000_0026_jpg.rf.de60a2efe2e1977aadac9a3682b777ff.jpg",
+        "verite": "500",
+        "prediction": "1000",
+        "score": 0.9654,
+        "classe_brute": "1000"
+      },
+      {
+        "image": "billet_500_1000_5000_0061_jpg.rf.a273eb624cea06f889628719298d1aa3.jpg",
+        "fichier_annote": "resultats/erreurs/err_billet_500_1000_5000_0061_jpg.rf.a273eb624cea06f889628719298d1aa3.jpg",
+        "verite": "500",
+        "prediction": "1000",
+        "score": 0.6899,
+        "classe_brute": "1000"
+      },
+      {
+        "image": "imgi_119_TOGO-BCEAO-BILLET-DE-BANQUE-5000-Francs-CFA_webp.rf.ad19874e6f9c3bb09a2b3260b03dda90.jpg",
+        "fichier_annote": "resultats/erreurs/err_imgi_119_TOGO-BCEAO-BILLET-DE-BANQUE-5000-Francs-CFA_webp.rf.ad19874e6f9c3bb09a2b3260b03dda90.jpg",
+        "verite": "5000",
+        "prediction": "rejet",
+        "score": 0.2905,
+        "classe_brute": "500"
+      },
+      {
+        "image": "imgi_122_Billet-1000-francs-CFA-Etats-de-lAfrique_webp.rf.f4c2e7b6df4f15e951af34f977beb366.jpg",
+        "fichier_annote": "resultats/erreurs/err_imgi_122_Billet-1000-francs-CFA-Etats-de-lAfrique_webp.rf.f4c2e7b6df4f15e951af34f977beb366.jpg",
+        "verite": "1000",
+        "prediction": "10000",
+        "score": 0.5622,
+        "classe_brute": "10000"
+      },
+      {
+        "image": "imgi_22_default_jpg.rf.b42cb11e1509f9ba0ad2d5a64b33a48b.jpg",
+        "fichier_annote": "resultats/erreurs/err_imgi_22_default_jpg.rf.b42cb11e1509f9ba0ad2d5a64b33a48b.jpg",
+        "verite": "2000",
+        "prediction": "rejet",
+        "score": 0.4145,
+        "classe_brute": "2000"
+      },
+      {
+        "image": "imgi_28_default-Copie-Copie_jpg.rf.7c487e475dde3a7b969bbe845dee7b67.jpg",
+        "fichier_annote": "resultats/erreurs/err_imgi_28_default-Copie-Copie_jpg.rf.7c487e475dde3a7b969bbe845dee7b67.jpg",
+        "verite": "1000",
+        "prediction": "500",
+        "score": 0.5131,
+        "classe_brute": "500"
+      },
+      {
+        "image": "imgi_36_default-Copie-2-_jpg.rf.fee6c9833bd7365ff71085df225df1a5.jpg",
+        "fichier_annote": "resultats/erreurs/err_imgi_36_default-Copie-2-_jpg.rf.fee6c9833bd7365ff71085df225df1a5.jpg",
+        "verite": "1000",
+        "prediction": "10000",
+        "score": 0.4857,
+        "classe_brute": "10000"
+      },
+      {
+        "image": "imgi_40_default_jpg.rf.683384c4701435176b5206858d2680bf.jpg",
+        "fichier_annote": "resultats/erreurs/err_imgi_40_default_jpg.rf.683384c4701435176b5206858d2680bf.jpg",
+        "verite": "1000",
+        "prediction": "rejet",
+        "score": 0.4431,
+        "classe_brute": "500"
+      },
+      {
+        "image": "imgi_79_images_jpg.rf.f8cf38f59617d2ecacd548168692f816.jpg",
+        "fichier_annote": "resultats/erreurs/err_imgi_79_images_jpg.rf.f8cf38f59617d2ecacd548168692f816.jpg",
+        "verite": "2000",
+        "prediction": "rejet",
+        "score": 0.3998,
+        "classe_brute": "10000"
+      }
+    ]
+  }
+}

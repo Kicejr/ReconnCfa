@@ -1,0 +1,20 @@
+# Environnements, caches et données locales volumineuses
+.venv/
+.gradio/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+data/
+data_cls/
+data_webcam*/
+
+# Fichiers OS / temporaires
+.DS_Store
+Thumbs.db
+*.tmp
+
+# On garde models/ et resultats/ dans le dépôt GitHub
+!models/
+!resultats/

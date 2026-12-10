@@ -1,0 +1,12 @@
+{
+  "seuil": 0.45,
+  "justification": "Seuil 0.45 choisi sur data/valid : meilleur taux de bonnes réponses (84.4 %) avec un taux de rejet des vrais billets de 4.7 %.",
+  "classes": [
+    "fond",
+    "1000",
+    "10000",
+    "2000",
+    "500",
+    "5000"
+  ]
+}
